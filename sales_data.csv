@@ -1,0 +1,501 @@
+Order ID,Order Date,Customer Name,Product Name,Category,Sales,Quantity,Profit,City
+ORD1001,2025-03-13,Customer 95,Monitor,Electronics,230.63,1,40.41,Karachi
+ORD1002,2025-02-17,Customer 28,Table Lamp,Furniture,91.63,2,17.88,Rawalpindi
+ORD1003,2025-12-26,Customer 70,Cabinet,Furniture,253.06,1,65.18,Peshawar
+ORD1004,2025-01-04,Customer 98,Bookshelf,Furniture,1140.0,8,269.71,Sargodha
+ORD1005,2025-06-22,Customer 14,Office Chair,Furniture,1084.22,7,241.41,Karachi
+ORD1006,2025-05-16,Customer 6,USB Drive,Electronics,58.31,2,15.0,Bahawalpur
+ORD1007,2025-10-10,Customer 38,Webcam,Electronics,153.25,2,28.54,Abbottabad
+ORD1008,2025-01-24,Customer 85,Router,Electronics,578.82,6,129.82,Rawalpindi
+ORD1009,2025-07-14,Customer 36,Pen Set,Office Supplies,25.71,2,6.88,Quetta
+ORD1010,2025-05-17,Customer 90,Paper Ream,Office Supplies,23.38,3,5.3,Sukkur
+ORD1011,2025-08-25,Customer 49,Keyboard,Electronics,135.92,3,26.94,Faisalabad
+ORD1012,2025-01-29,Customer 30,Table Lamp,Furniture,186.65,4,50.03,Abbottabad
+ORD1013,2025-10-18,Customer 92,Mouse,Electronics,147.03,6,29.75,Multan
+ORD1014,2025-08-23,Customer 19,Desk,Furniture,2349.9,8,699.49,Faisalabad
+ORD1015,2025-10-27,Customer 55,Printer,Electronics,755.28,4,142.18,Sukkur
+ORD1016,2025-03-12,Customer 66,Calculator,Office Supplies,149.75,7,41.96,Quetta
+ORD1017,2025-03-23,Customer 88,Keyboard,Electronics,48.25,1,8.61,Peshawar
+ORD1018,2025-08-28,Customer 68,Router,Electronics,185.62,2,41.53,Faisalabad
+ORD1019,2025-10-02,Customer 97,Table Lamp,Furniture,46.62,1,9.3,Faisalabad
+ORD1020,2025-01-02,Customer 93,Stapler,Office Supplies,28.76,2,6.91,Sukkur
+ORD1021,2025-11-17,Customer 39,Notebook Pack,Office Supplies,54.08,3,12.64,Abbottabad
+ORD1022,2025-10-04,Customer 100,Cabinet,Furniture,930.57,4,265.2,Sukkur
+ORD1023,2025-02-27,Customer 47,Cabinet,Furniture,254.95,1,59.73,Sukkur
+ORD1024,2025-02-10,Customer 11,Pen Set,Office Supplies,43.76,4,13.81,Bahawalpur
+ORD1025,2025-03-06,Customer 17,Whiteboard,Office Supplies,120.52,2,24.31,Hyderabad
+ORD1026,2025-08-05,Customer 28,Whiteboard,Office Supplies,157.25,3,41.36,Sukkur
+ORD1027,2025-12-10,Customer 84,Table Lamp,Furniture,187.67,4,42.22,Multan
+ORD1028,2025-06-23,Customer 3,Webcam,Electronics,517.55,8,106.79,Gujranwala
+ORD1029,2025-12-29,Customer 81,Table Lamp,Furniture,183.18,4,35.33,Lahore
+ORD1030,2025-02-06,Customer 66,Bookshelf,Furniture,302.7,2,68.63,Rawalpindi
+ORD1031,2025-10-20,Customer 74,Notebook Pack,Office Supplies,135.77,8,34.12,Quetta
+ORD1032,2025-02-19,Customer 85,Bookshelf,Furniture,1188.88,8,210.28,Peshawar
+ORD1033,2025-01-28,Customer 87,Paper Ream,Office Supplies,55.0,7,16.04,Hyderabad
+ORD1034,2025-02-25,Customer 32,Monitor,Electronics,215.72,1,42.11,Rawalpindi
+ORD1035,2025-08-25,Customer 32,Desk,Furniture,2227.29,8,524.04,Abbottabad
+ORD1036,2025-02-20,Customer 7,Keyboard,Electronics,382.18,8,91.39,Hyderabad
+ORD1037,2025-05-02,Customer 22,Table Lamp,Furniture,49.22,1,12.88,Peshawar
+ORD1038,2025-01-31,Customer 22,Whiteboard,Office Supplies,414.81,8,92.2,Peshawar
+ORD1039,2025-08-21,Customer 37,Laptop,Electronics,8005.54,7,1870.9,Peshawar
+ORD1040,2025-01-30,Customer 75,Table Lamp,Furniture,335.15,8,80.84,Bahawalpur
+ORD1041,2025-10-27,Customer 62,Table Lamp,Furniture,47.23,1,9.05,Sialkot
+ORD1042,2025-04-06,Customer 9,Cabinet,Furniture,683.53,3,180.56,Gujranwala
+ORD1043,2025-10-19,Customer 32,Keyboard,Electronics,176.54,4,47.07,Gujranwala
+ORD1044,2025-10-26,Customer 73,Router,Electronics,97.27,1,19.35,Sialkot
+ORD1045,2025-05-03,Customer 34,Stapler,Office Supplies,70.56,5,21.73,Peshawar
+ORD1046,2025-02-07,Customer 2,Printer,Electronics,892.3,5,205.03,Quetta
+ORD1047,2025-05-16,Customer 17,Router,Electronics,173.78,2,35.41,Sukkur
+ORD1048,2025-03-22,Customer 57,Paper Ream,Office Supplies,17.21,2,3.79,Abbottabad
+ORD1049,2025-12-01,Customer 68,Table Lamp,Furniture,230.03,5,65.72,Lahore
+ORD1050,2025-03-10,Customer 34,Table Lamp,Furniture,244.43,5,46.28,Karachi
+ORD1051,2025-06-25,Customer 27,Monitor,Electronics,629.95,3,140.66,Hyderabad
+ORD1052,2025-01-27,Customer 12,Notebook Pack,Office Supplies,136.83,8,46.53,Hyderabad
+ORD1053,2025-03-08,Customer 82,Headphones,Electronics,363.53,5,84.01,Faisalabad
+ORD1054,2025-01-05,Customer 15,Office Chair,Furniture,1293.23,8,310.74,Karachi
+ORD1055,2025-03-17,Customer 56,Printer,Electronics,192.05,1,36.16,Islamabad
+ORD1056,2025-01-21,Customer 46,Mouse,Electronics,121.62,5,35.2,Rawalpindi
+ORD1057,2025-07-28,Customer 80,Bookshelf,Furniture,271.81,2,61.44,Bahawalpur
+ORD1058,2025-04-01,Customer 53,Printer,Electronics,772.5,4,166.67,Lahore
+ORD1059,2025-12-09,Customer 95,Office Chair,Furniture,1014.22,6,231.52,Sargodha
+ORD1060,2025-07-15,Customer 5,Bookshelf,Furniture,652.29,5,162.08,Abbottabad
+ORD1061,2025-06-29,Customer 40,Whiteboard,Office Supplies,206.78,4,56.03,Abbottabad
+ORD1062,2025-06-18,Customer 36,Bookshelf,Furniture,506.65,4,105.27,Abbottabad
+ORD1063,2025-12-14,Customer 69,Keyboard,Electronics,218.3,5,50.19,Multan
+ORD1064,2025-10-25,Customer 34,Laptop,Electronics,2580.98,2,434.15,Lahore
+ORD1065,2025-08-12,Customer 78,Monitor,Electronics,1492.47,7,351.09,Sialkot
+ORD1066,2025-01-23,Customer 91,Monitor,Electronics,1663.05,7,275.95,Peshawar
+ORD1067,2025-12-07,Customer 43,Laptop,Electronics,4669.65,4,794.87,Gujranwala
+ORD1068,2025-06-08,Customer 86,Stapler,Office Supplies,31.32,2,7.36,Peshawar
+ORD1069,2025-04-09,Customer 54,Stapler,Office Supplies,109.14,7,28.61,Hyderabad
+ORD1070,2025-10-08,Customer 1,USB Drive,Electronics,92.08,3,22.09,Faisalabad
+ORD1071,2025-12-02,Customer 42,Pen Set,Office Supplies,47.33,4,12.38,Quetta
+ORD1072,2025-03-28,Customer 85,Webcam,Electronics,579.67,8,120.54,Karachi
+ORD1073,2025-05-01,Customer 87,Pen Set,Office Supplies,66.14,6,21.25,Faisalabad
+ORD1074,2025-09-01,Customer 79,Bookshelf,Furniture,520.5,4,98.22,Abbottabad
+ORD1075,2025-04-10,Customer 92,Keyboard,Electronics,353.84,8,84.15,Bahawalpur
+ORD1076,2025-12-19,Customer 1,USB Drive,Electronics,235.18,8,54.98,Sukkur
+ORD1077,2025-12-23,Customer 67,Monitor,Electronics,1453.4,7,353.32,Quetta
+ORD1078,2025-03-10,Customer 60,Mouse,Electronics,108.35,4,20.37,Hyderabad
+ORD1079,2025-11-10,Customer 93,Cabinet,Furniture,1635.01,6,416.37,Sukkur
+ORD1080,2025-03-23,Customer 96,Cabinet,Furniture,1865.7,7,428.04,Abbottabad
+ORD1081,2025-11-23,Customer 36,Whiteboard,Office Supplies,418.81,8,86.29,Sargodha
+ORD1082,2025-02-09,Customer 92,Cabinet,Furniture,2050.7,8,436.72,Faisalabad
+ORD1083,2025-02-11,Customer 18,Bookshelf,Furniture,677.02,5,173.58,Islamabad
+ORD1084,2025-02-02,Customer 54,Bookshelf,Furniture,1018.01,7,227.34,Peshawar
+ORD1085,2025-08-04,Customer 50,Stapler,Office Supplies,117.98,8,28.25,Sukkur
+ORD1086,2025-07-14,Customer 62,Calculator,Office Supplies,23.57,1,5.53,Lahore
+ORD1087,2025-08-03,Customer 69,Paper Ream,Office Supplies,42.03,5,11.41,Bahawalpur
+ORD1088,2025-09-06,Customer 4,Table Lamp,Furniture,179.58,4,40.0,Peshawar
+ORD1089,2025-03-07,Customer 80,Stapler,Office Supplies,109.71,7,31.81,Sialkot
+ORD1090,2025-02-12,Customer 83,Laptop,Electronics,8554.38,7,1789.54,Peshawar
+ORD1091,2025-06-17,Customer 28,Printer,Electronics,1348.34,8,253.14,Quetta
+ORD1092,2025-08-04,Customer 33,Stapler,Office Supplies,94.7,6,22.84,Abbottabad
+ORD1093,2025-06-29,Customer 29,Keyboard,Electronics,325.4,8,81.26,Hyderabad
+ORD1094,2025-04-13,Customer 3,Keyboard,Electronics,47.29,1,11.8,Gujranwala
+ORD1095,2025-10-16,Customer 28,Printer,Electronics,666.18,4,149.49,Quetta
+ORD1096,2025-02-28,Customer 100,Notebook Pack,Office Supplies,100.82,6,31.29,Abbottabad
+ORD1097,2025-06-09,Customer 74,Office Chair,Furniture,737.3,5,162.05,Hyderabad
+ORD1098,2025-10-31,Customer 89,USB Drive,Electronics,228.54,7,49.24,Abbottabad
+ORD1099,2025-12-17,Customer 77,Bookshelf,Furniture,291.04,2,55.24,Sargodha
+ORD1100,2025-07-09,Customer 9,Monitor,Electronics,213.28,1,43.71,Sialkot
+ORD1101,2025-02-24,Customer 56,Stapler,Office Supplies,16.05,1,4.52,Multan
+ORD1102,2025-11-30,Customer 35,Webcam,Electronics,207.29,3,49.21,Gujranwala
+ORD1103,2025-10-31,Customer 35,Table Lamp,Furniture,357.47,8,99.47,Multan
+ORD1104,2025-08-26,Customer 73,Bookshelf,Furniture,267.62,2,58.82,Gujranwala
+ORD1105,2025-04-04,Customer 63,USB Drive,Electronics,163.03,6,54.74,Rawalpindi
+ORD1106,2025-12-26,Customer 36,Paper Ream,Office Supplies,38.72,5,11.52,Sialkot
+ORD1107,2025-09-08,Customer 72,Laptop,Electronics,4402.19,4,1044.51,Sargodha
+ORD1108,2025-01-09,Customer 12,Bookshelf,Furniture,1152.68,8,239.12,Faisalabad
+ORD1109,2025-10-25,Customer 48,Bookshelf,Furniture,1017.59,7,193.72,Quetta
+ORD1110,2025-06-19,Customer 46,Table Lamp,Furniture,265.98,6,72.49,Bahawalpur
+ORD1111,2025-04-09,Customer 41,Webcam,Electronics,336.46,5,66.92,Karachi
+ORD1112,2025-05-22,Customer 93,Table Lamp,Furniture,126.67,3,36.15,Gujranwala
+ORD1113,2025-06-01,Customer 30,Cabinet,Furniture,1370.13,5,339.92,Multan
+ORD1114,2025-05-21,Customer 6,Office Chair,Furniture,722.26,5,202.73,Lahore
+ORD1115,2025-09-09,Customer 14,Table Lamp,Furniture,233.88,5,46.78,Abbottabad
+ORD1116,2025-04-05,Customer 7,Laptop,Electronics,5963.28,5,1171.43,Faisalabad
+ORD1117,2025-02-07,Customer 74,Whiteboard,Office Supplies,117.09,2,23.05,Hyderabad
+ORD1118,2025-06-05,Customer 11,Mouse,Electronics,69.74,3,18.45,Rawalpindi
+ORD1119,2025-04-26,Customer 100,Monitor,Electronics,1572.75,7,351.63,Sialkot
+ORD1120,2025-10-29,Customer 55,USB Drive,Electronics,259.61,8,58.81,Faisalabad
+ORD1121,2025-04-17,Customer 81,Calculator,Office Supplies,22.48,1,5.48,Rawalpindi
+ORD1122,2025-02-08,Customer 21,Notebook Pack,Office Supplies,33.53,2,8.7,Lahore
+ORD1123,2025-01-17,Customer 30,Headphones,Electronics,664.24,8,142.27,Faisalabad
+ORD1124,2025-05-16,Customer 81,Pen Set,Office Supplies,87.77,8,21.44,Gujranwala
+ORD1125,2025-03-18,Customer 35,Desk,Furniture,1938.21,7,467.21,Abbottabad
+ORD1126,2025-11-01,Customer 96,Printer,Electronics,328.29,2,78.19,Abbottabad
+ORD1127,2025-06-05,Customer 90,Calculator,Office Supplies,108.66,5,24.69,Peshawar
+ORD1128,2025-08-10,Customer 95,Notebook Pack,Office Supplies,142.21,8,41.57,Multan
+ORD1129,2025-12-12,Customer 74,Router,Electronics,429.96,5,89.16,Gujranwala
+ORD1130,2025-03-31,Customer 61,Laptop,Electronics,6091.5,5,1326.29,Sialkot
+ORD1131,2025-11-22,Customer 63,Webcam,Electronics,327.7,5,77.56,Karachi
+ORD1132,2025-02-23,Customer 21,Whiteboard,Office Supplies,323.95,6,66.85,Multan
+ORD1133,2025-10-09,Customer 5,Headphones,Electronics,612.89,8,169.64,Quetta
+ORD1134,2025-07-26,Customer 66,Keyboard,Electronics,256.63,6,50.78,Abbottabad
+ORD1135,2025-07-05,Customer 80,Laptop,Electronics,9433.44,8,1680.06,Sargodha
+ORD1136,2025-10-09,Customer 17,Whiteboard,Office Supplies,462.88,8,84.62,Sukkur
+ORD1137,2025-01-15,Customer 81,Pen Set,Office Supplies,103.31,8,23.85,Gujranwala
+ORD1138,2025-07-28,Customer 12,Bookshelf,Furniture,404.1,3,72.49,Rawalpindi
+ORD1139,2025-03-20,Customer 64,Monitor,Electronics,1917.37,8,381.27,Sukkur
+ORD1140,2025-08-30,Customer 32,Pen Set,Office Supplies,58.99,5,14.89,Quetta
+ORD1141,2025-09-18,Customer 96,Table Lamp,Furniture,131.86,3,38.57,Sukkur
+ORD1142,2025-08-01,Customer 44,Printer,Electronics,343.89,2,78.12,Sukkur
+ORD1143,2025-06-02,Customer 76,Cabinet,Furniture,1330.14,5,273.94,Gujranwala
+ORD1144,2025-06-20,Customer 71,Whiteboard,Office Supplies,163.24,3,35.77,Sargodha
+ORD1145,2025-04-07,Customer 90,Table Lamp,Furniture,312.19,7,71.51,Rawalpindi
+ORD1146,2025-01-23,Customer 41,Calculator,Office Supplies,145.79,7,38.86,Bahawalpur
+ORD1147,2025-11-30,Customer 20,Whiteboard,Office Supplies,376.23,7,89.5,Quetta
+ORD1148,2025-02-21,Customer 57,Mouse,Electronics,75.03,3,18.65,Karachi
+ORD1149,2025-12-02,Customer 20,Cabinet,Furniture,1806.14,8,411.68,Karachi
+ORD1150,2025-11-29,Customer 11,Whiteboard,Office Supplies,266.12,5,64.62,Abbottabad
+ORD1151,2025-09-07,Customer 70,Stapler,Office Supplies,114.54,7,29.42,Lahore
+ORD1152,2025-05-28,Customer 30,Router,Electronics,179.92,2,42.95,Bahawalpur
+ORD1153,2025-12-27,Customer 13,Keyboard,Electronics,345.14,7,77.29,Quetta
+ORD1154,2025-01-29,Customer 38,Office Chair,Furniture,864.55,5,163.68,Multan
+ORD1155,2025-10-17,Customer 88,Paper Ream,Office Supplies,52.03,7,14.17,Sargodha
+ORD1156,2025-07-15,Customer 80,Office Chair,Furniture,448.81,3,125.26,Hyderabad
+ORD1157,2025-08-25,Customer 82,Bookshelf,Furniture,1212.47,8,205.74,Faisalabad
+ORD1158,2025-08-27,Customer 37,Webcam,Electronics,361.68,5,86.97,Hyderabad
+ORD1159,2025-10-28,Customer 39,Table Lamp,Furniture,123.49,3,38.88,Hyderabad
+ORD1160,2025-07-16,Customer 62,Headphones,Electronics,396.55,5,82.88,Karachi
+ORD1161,2025-12-25,Customer 38,Bookshelf,Furniture,994.1,7,216.28,Lahore
+ORD1162,2025-01-26,Customer 78,USB Drive,Electronics,135.24,5,45.84,Bahawalpur
+ORD1163,2025-06-30,Customer 29,Whiteboard,Office Supplies,290.17,5,53.52,Hyderabad
+ORD1164,2025-12-04,Customer 88,Desk,Furniture,1553.33,5,408.14,Abbottabad
+ORD1165,2025-06-08,Customer 57,Printer,Electronics,389.05,2,74.1,Lahore
+ORD1166,2025-06-01,Customer 42,Calculator,Office Supplies,138.13,6,25.08,Bahawalpur
+ORD1167,2025-07-07,Customer 68,Headphones,Electronics,225.64,3,60.19,Sialkot
+ORD1168,2025-09-04,Customer 38,Notebook Pack,Office Supplies,51.38,3,16.95,Bahawalpur
+ORD1169,2025-04-26,Customer 87,Stapler,Office Supplies,29.81,2,6.64,Bahawalpur
+ORD1170,2025-05-16,Customer 69,USB Drive,Electronics,165.25,6,45.98,Karachi
+ORD1171,2025-10-27,Customer 49,Webcam,Electronics,434.52,6,96.2,Abbottabad
+ORD1172,2025-11-14,Customer 72,Paper Ream,Office Supplies,16.56,2,3.95,Multan
+ORD1173,2025-08-26,Customer 90,Router,Electronics,391.22,4,84.33,Faisalabad
+ORD1174,2025-06-05,Customer 64,Headphones,Electronics,148.47,2,42.43,Karachi
+ORD1175,2025-08-21,Customer 48,Monitor,Electronics,948.16,4,153.77,Hyderabad
+ORD1176,2025-08-01,Customer 84,Table Lamp,Furniture,320.5,7,83.98,Karachi
+ORD1177,2025-12-20,Customer 48,Whiteboard,Office Supplies,418.81,7,76.6,Rawalpindi
+ORD1178,2025-02-20,Customer 88,Webcam,Electronics,610.46,8,137.06,Multan
+ORD1179,2025-03-04,Customer 59,Table Lamp,Furniture,246.27,6,60.08,Karachi
+ORD1180,2025-03-06,Customer 73,Desk,Furniture,273.03,1,70.01,Rawalpindi
+ORD1181,2025-04-30,Customer 43,Keyboard,Electronics,183.11,4,45.01,Sargodha
+ORD1182,2025-03-08,Customer 70,Printer,Electronics,171.98,1,41.78,Faisalabad
+ORD1183,2025-01-08,Customer 46,Office Chair,Furniture,330.31,2,64.82,Sargodha
+ORD1184,2025-03-06,Customer 95,Bookshelf,Furniture,758.65,6,163.11,Peshawar
+ORD1185,2025-07-05,Customer 66,Cabinet,Furniture,524.57,2,118.86,Gujranwala
+ORD1186,2025-01-23,Customer 94,Monitor,Electronics,1761.35,8,424.14,Sargodha
+ORD1187,2025-02-01,Customer 62,Cabinet,Furniture,1239.51,5,355.68,Abbottabad
+ORD1188,2025-08-16,Customer 10,USB Drive,Electronics,217.82,7,55.78,Sukkur
+ORD1189,2025-05-21,Customer 80,Keyboard,Electronics,275.85,6,49.58,Hyderabad
+ORD1190,2025-05-31,Customer 59,Calculator,Office Supplies,128.86,6,31.17,Sialkot
+ORD1191,2025-12-02,Customer 84,Router,Electronics,611.69,7,151.3,Sukkur
+ORD1192,2025-07-31,Customer 44,Table Lamp,Furniture,177.48,4,50.83,Abbottabad
+ORD1193,2025-08-07,Customer 41,Webcam,Electronics,481.77,7,87.99,Hyderabad
+ORD1194,2025-08-31,Customer 9,Notebook Pack,Office Supplies,117.8,6,32.24,Karachi
+ORD1195,2025-07-10,Customer 17,Keyboard,Electronics,88.77,2,21.96,Sialkot
+ORD1196,2025-12-07,Customer 97,Mouse,Electronics,155.1,6,34.72,Peshawar
+ORD1197,2025-10-23,Customer 65,Mouse,Electronics,127.51,5,28.22,Rawalpindi
+ORD1198,2025-10-12,Customer 48,Printer,Electronics,1360.58,8,236.12,Karachi
+ORD1199,2025-11-15,Customer 79,Notebook Pack,Office Supplies,76.42,4,22.76,Hyderabad
+ORD1200,2025-12-22,Customer 35,Table Lamp,Furniture,45.98,1,11.69,Lahore
+ORD1201,2025-06-23,Customer 45,Office Chair,Furniture,832.43,5,184.72,Lahore
+ORD1202,2025-03-14,Customer 95,Office Chair,Furniture,486.37,3,115.24,Hyderabad
+ORD1203,2025-08-03,Customer 59,Laptop,Electronics,2518.13,2,425.31,Multan
+ORD1204,2025-10-18,Customer 77,Office Chair,Furniture,923.83,6,223.14,Karachi
+ORD1205,2025-12-12,Customer 11,Mouse,Electronics,69.86,3,18.85,Faisalabad
+ORD1206,2025-05-20,Customer 28,Webcam,Electronics,488.59,7,102.57,Sargodha
+ORD1207,2025-12-14,Customer 87,Cabinet,Furniture,484.52,2,101.32,Gujranwala
+ORD1208,2025-11-03,Customer 8,Whiteboard,Office Supplies,250.0,5,57.49,Lahore
+ORD1209,2025-05-11,Customer 38,Desk,Furniture,1633.6,5,415.1,Multan
+ORD1210,2025-03-08,Customer 49,Monitor,Electronics,219.88,1,43.75,Sialkot
+ORD1211,2025-01-22,Customer 56,Bookshelf,Furniture,768.11,6,206.05,Lahore
+ORD1212,2025-10-21,Customer 52,Webcam,Electronics,150.14,2,30.91,Bahawalpur
+ORD1213,2025-06-16,Customer 22,Headphones,Electronics,369.21,5,72.75,Sargodha
+ORD1214,2025-02-15,Customer 56,Router,Electronics,810.47,8,186.87,Abbottabad
+ORD1215,2025-02-10,Customer 51,Monitor,Electronics,868.68,4,172.83,Abbottabad
+ORD1216,2025-02-09,Customer 66,Pen Set,Office Supplies,67.99,6,20.01,Hyderabad
+ORD1217,2025-11-27,Customer 19,Monitor,Electronics,951.44,4,169.16,Rawalpindi
+ORD1218,2025-03-20,Customer 98,Monitor,Electronics,627.79,3,117.37,Sargodha
+ORD1219,2025-08-26,Customer 97,Keyboard,Electronics,147.18,3,31.54,Gujranwala
+ORD1220,2025-11-26,Customer 82,Calculator,Office Supplies,182.38,8,46.11,Gujranwala
+ORD1221,2025-08-15,Customer 81,Stapler,Office Supplies,83.72,6,19.86,Faisalabad
+ORD1222,2025-08-25,Customer 58,Notebook Pack,Office Supplies,17.47,1,4.15,Lahore
+ORD1223,2025-02-16,Customer 79,Mouse,Electronics,159.95,6,29.9,Gujranwala
+ORD1224,2025-01-22,Customer 58,Cabinet,Furniture,1736.95,7,429.13,Sukkur
+ORD1225,2025-03-19,Customer 8,Calculator,Office Supplies,84.86,4,19.81,Quetta
+ORD1226,2025-11-27,Customer 23,Monitor,Electronics,1447.35,6,225.11,Lahore
+ORD1227,2025-11-09,Customer 21,Bookshelf,Furniture,1229.98,8,242.31,Multan
+ORD1228,2025-12-14,Customer 77,Paper Ream,Office Supplies,39.1,5,11.1,Lahore
+ORD1229,2025-07-17,Customer 37,Stapler,Office Supplies,28.98,2,8.19,Faisalabad
+ORD1230,2025-03-14,Customer 45,Router,Electronics,275.5,3,61.99,Faisalabad
+ORD1231,2025-06-08,Customer 72,USB Drive,Electronics,91.71,3,28.2,Peshawar
+ORD1232,2025-12-17,Customer 68,Stapler,Office Supplies,46.53,3,13.58,Karachi
+ORD1233,2025-04-20,Customer 44,Headphones,Electronics,433.75,6,99.74,Sargodha
+ORD1234,2025-02-09,Customer 38,Whiteboard,Office Supplies,207.97,4,41.04,Abbottabad
+ORD1235,2025-11-13,Customer 17,Monitor,Electronics,227.12,1,51.78,Gujranwala
+ORD1236,2025-11-16,Customer 22,USB Drive,Electronics,83.92,3,27.18,Bahawalpur
+ORD1237,2025-05-02,Customer 57,Webcam,Electronics,68.75,1,16.06,Gujranwala
+ORD1238,2025-08-29,Customer 25,Pen Set,Office Supplies,90.89,8,21.5,Multan
+ORD1239,2025-07-15,Customer 65,Calculator,Office Supplies,174.65,8,36.51,Sialkot
+ORD1240,2025-03-12,Customer 33,Headphones,Electronics,255.21,3,60.51,Lahore
+ORD1241,2025-09-22,Customer 16,Whiteboard,Office Supplies,333.6,6,60.55,Faisalabad
+ORD1242,2025-03-17,Customer 56,Keyboard,Electronics,128.87,3,34.86,Karachi
+ORD1243,2025-08-01,Customer 7,Bookshelf,Furniture,1206.16,8,281.33,Peshawar
+ORD1244,2025-07-11,Customer 29,Cabinet,Furniture,1420.73,6,431.21,Lahore
+ORD1245,2025-03-16,Customer 18,Stapler,Office Supplies,32.04,2,8.48,Lahore
+ORD1246,2025-12-28,Customer 61,Pen Set,Office Supplies,99.76,8,20.53,Quetta
+ORD1247,2025-04-21,Customer 20,Router,Electronics,102.71,1,16.15,Sialkot
+ORD1248,2025-06-04,Customer 16,Router,Electronics,613.29,7,128.13,Lahore
+ORD1249,2025-02-02,Customer 15,Bookshelf,Furniture,1007.23,7,220.32,Abbottabad
+ORD1250,2025-03-15,Customer 38,Whiteboard,Office Supplies,56.45,1,12.36,Peshawar
+ORD1251,2025-12-07,Customer 86,Laptop,Electronics,6826.41,6,1391.94,Karachi
+ORD1252,2025-09-17,Customer 65,Cabinet,Furniture,1370.3,6,363.75,Sialkot
+ORD1253,2025-07-18,Customer 48,Laptop,Electronics,9027.2,7,1373.26,Faisalabad
+ORD1254,2025-12-03,Customer 81,Laptop,Electronics,7615.47,6,1350.61,Karachi
+ORD1255,2025-06-23,Customer 83,Calculator,Office Supplies,122.32,6,28.23,Islamabad
+ORD1256,2025-02-02,Customer 92,Webcam,Electronics,574.75,8,134.95,Sargodha
+ORD1257,2025-04-13,Customer 6,Webcam,Electronics,67.11,1,12.26,Multan
+ORD1258,2025-05-10,Customer 5,Pen Set,Office Supplies,92.22,7,21.36,Sargodha
+ORD1259,2025-12-02,Customer 43,Desk,Furniture,1457.09,5,417.13,Faisalabad
+ORD1260,2025-08-14,Customer 50,Monitor,Electronics,1303.36,6,259.2,Multan
+ORD1261,2025-09-23,Customer 35,Office Chair,Furniture,1329.17,8,303.02,Sargodha
+ORD1262,2025-04-03,Customer 70,Keyboard,Electronics,288.47,7,72.87,Faisalabad
+ORD1263,2025-06-06,Customer 58,Stapler,Office Supplies,27.48,2,8.51,Gujranwala
+ORD1264,2025-01-22,Customer 94,Headphones,Electronics,249.11,3,50.79,Abbottabad
+ORD1265,2025-01-30,Customer 10,Paper Ream,Office Supplies,53.48,7,16.69,Hyderabad
+ORD1266,2025-03-23,Customer 4,USB Drive,Electronics,180.47,6,52.8,Islamabad
+ORD1267,2025-11-27,Customer 47,Router,Electronics,689.29,8,132.3,Multan
+ORD1268,2025-07-09,Customer 48,USB Drive,Electronics,30.63,1,8.57,Quetta
+ORD1269,2025-11-29,Customer 36,Keyboard,Electronics,135.8,3,28.78,Rawalpindi
+ORD1270,2025-07-18,Customer 72,Monitor,Electronics,230.37,1,44.98,Karachi
+ORD1271,2025-11-10,Customer 37,Notebook Pack,Office Supplies,93.67,5,22.15,Bahawalpur
+ORD1272,2025-08-20,Customer 23,Whiteboard,Office Supplies,203.4,4,54.77,Sukkur
+ORD1273,2025-06-13,Customer 86,Webcam,Electronics,148.69,2,35.61,Multan
+ORD1274,2025-12-31,Customer 91,Keyboard,Electronics,242.61,5,57.03,Sukkur
+ORD1275,2025-04-13,Customer 18,Office Chair,Furniture,961.68,6,203.65,Rawalpindi
+ORD1276,2025-08-28,Customer 71,Whiteboard,Office Supplies,53.47,1,12.35,Islamabad
+ORD1277,2025-09-03,Customer 68,Router,Electronics,173.5,2,38.37,Peshawar
+ORD1278,2025-02-07,Customer 58,Headphones,Electronics,148.01,2,33.37,Quetta
+ORD1279,2025-10-10,Customer 82,Cabinet,Furniture,1388.5,6,407.38,Gujranwala
+ORD1280,2025-01-29,Customer 16,Office Chair,Furniture,473.53,3,139.71,Sialkot
+ORD1281,2025-12-30,Customer 29,Printer,Electronics,839.64,5,162.59,Multan
+ORD1282,2025-11-22,Customer 71,Cabinet,Furniture,1336.48,5,270.07,Faisalabad
+ORD1283,2025-11-25,Customer 22,Printer,Electronics,920.6,5,146.54,Gujranwala
+ORD1284,2025-11-06,Customer 44,Calculator,Office Supplies,61.66,3,15.75,Abbottabad
+ORD1285,2025-01-24,Customer 83,Calculator,Office Supplies,23.43,1,4.06,Sargodha
+ORD1286,2025-08-02,Customer 80,Calculator,Office Supplies,113.32,5,27.67,Hyderabad
+ORD1287,2025-11-25,Customer 39,Laptop,Electronics,10346.87,8,1955.0,Quetta
+ORD1288,2025-01-31,Customer 21,Bookshelf,Furniture,940.3,7,174.13,Quetta
+ORD1289,2025-03-15,Customer 41,Headphones,Electronics,635.45,8,134.8,Abbottabad
+ORD1290,2025-07-09,Customer 66,Stapler,Office Supplies,98.56,6,20.46,Sialkot
+ORD1291,2025-08-19,Customer 32,Monitor,Electronics,1251.82,6,229.23,Islamabad
+ORD1292,2025-11-12,Customer 54,Monitor,Electronics,210.77,1,42.91,Rawalpindi
+ORD1293,2025-04-08,Customer 98,Office Chair,Furniture,1043.28,6,261.23,Islamabad
+ORD1294,2025-01-12,Customer 12,Whiteboard,Office Supplies,439.89,8,88.65,Peshawar
+ORD1295,2025-06-30,Customer 7,Cabinet,Furniture,2186.67,8,425.31,Lahore
+ORD1296,2025-12-11,Customer 61,Pen Set,Office Supplies,97.87,8,27.29,Faisalabad
+ORD1297,2025-05-16,Customer 94,Table Lamp,Furniture,48.12,1,10.7,Multan
+ORD1298,2025-10-15,Customer 25,USB Drive,Electronics,163.63,6,39.38,Multan
+ORD1299,2025-10-09,Customer 36,Table Lamp,Furniture,205.81,5,55.09,Abbottabad
+ORD1300,2025-07-11,Customer 44,Router,Electronics,175.89,2,33.55,Sialkot
+ORD1301,2025-09-14,Customer 6,Paper Ream,Office Supplies,22.56,3,6.02,Lahore
+ORD1302,2025-09-23,Customer 59,Mouse,Electronics,78.2,3,20.19,Islamabad
+ORD1303,2025-03-25,Customer 51,Router,Electronics,275.19,3,62.71,Gujranwala
+ORD1304,2025-09-08,Customer 91,Pen Set,Office Supplies,72.11,6,18.07,Gujranwala
+ORD1305,2025-12-11,Customer 15,Pen Set,Office Supplies,102.06,8,22.74,Peshawar
+ORD1306,2025-12-19,Customer 81,Calculator,Office Supplies,116.53,5,27.25,Lahore
+ORD1307,2025-10-24,Customer 74,Router,Electronics,724.36,8,169.96,Rawalpindi
+ORD1308,2025-11-14,Customer 100,Mouse,Electronics,186.82,8,50.48,Abbottabad
+ORD1309,2025-10-21,Customer 90,USB Drive,Electronics,95.79,3,21.53,Karachi
+ORD1310,2025-07-31,Customer 89,Desk,Furniture,296.46,1,72.56,Rawalpindi
+ORD1311,2025-02-01,Customer 91,Headphones,Electronics,687.72,8,157.58,Islamabad
+ORD1312,2025-09-02,Customer 68,Cabinet,Furniture,1012.18,4,287.82,Peshawar
+ORD1313,2025-10-07,Customer 46,Stapler,Office Supplies,44.64,3,12.16,Hyderabad
+ORD1314,2025-10-13,Customer 39,Notebook Pack,Office Supplies,135.14,8,35.94,Rawalpindi
+ORD1315,2025-09-08,Customer 41,Pen Set,Office Supplies,62.46,5,16.14,Quetta
+ORD1316,2025-10-06,Customer 49,Paper Ream,Office Supplies,38.3,5,10.29,Sukkur
+ORD1317,2025-05-29,Customer 6,USB Drive,Electronics,196.37,6,53.85,Faisalabad
+ORD1318,2025-09-03,Customer 28,Keyboard,Electronics,292.9,6,63.74,Rawalpindi
+ORD1319,2025-03-12,Customer 14,Table Lamp,Furniture,244.49,5,59.32,Gujranwala
+ORD1320,2025-09-29,Customer 29,Calculator,Office Supplies,83.47,4,21.36,Hyderabad
+ORD1321,2025-08-30,Customer 13,Bookshelf,Furniture,128.81,1,27.96,Hyderabad
+ORD1322,2025-03-22,Customer 53,Printer,Electronics,196.72,1,41.69,Hyderabad
+ORD1323,2025-05-28,Customer 42,Whiteboard,Office Supplies,453.25,8,105.83,Faisalabad
+ORD1324,2025-01-20,Customer 23,Mouse,Electronics,51.52,2,10.71,Peshawar
+ORD1325,2025-09-11,Customer 24,Office Chair,Furniture,175.91,1,38.35,Sukkur
+ORD1326,2025-02-24,Customer 43,Pen Set,Office Supplies,10.82,1,3.08,Faisalabad
+ORD1327,2025-09-16,Customer 60,Webcam,Electronics,603.6,8,102.44,Faisalabad
+ORD1328,2025-11-28,Customer 33,Desk,Furniture,579.68,2,163.87,Bahawalpur
+ORD1329,2025-10-18,Customer 87,Office Chair,Furniture,167.57,1,44.65,Sargodha
+ORD1330,2025-07-27,Customer 55,Desk,Furniture,919.97,3,237.49,Sialkot
+ORD1331,2025-03-13,Customer 62,Stapler,Office Supplies,29.4,2,6.71,Multan
+ORD1332,2025-05-17,Customer 43,Bookshelf,Furniture,133.3,1,26.83,Faisalabad
+ORD1333,2025-05-01,Customer 8,Calculator,Office Supplies,20.95,1,4.72,Hyderabad
+ORD1334,2025-09-15,Customer 91,Monitor,Electronics,1692.0,8,346.38,Sargodha
+ORD1335,2025-07-08,Customer 79,Pen Set,Office Supplies,24.67,2,7.06,Rawalpindi
+ORD1336,2025-11-07,Customer 48,Bookshelf,Furniture,418.17,3,88.38,Peshawar
+ORD1337,2025-04-22,Customer 98,Table Lamp,Furniture,378.53,8,98.63,Rawalpindi
+ORD1338,2025-07-05,Customer 10,Router,Electronics,190.97,2,40.45,Sukkur
+ORD1339,2025-09-16,Customer 26,Calculator,Office Supplies,40.14,2,10.19,Gujranwala
+ORD1340,2025-08-15,Customer 15,Table Lamp,Furniture,125.94,3,37.68,Hyderabad
+ORD1341,2025-01-29,Customer 59,Desk,Furniture,2203.65,8,602.49,Islamabad
+ORD1342,2025-08-25,Customer 87,Cabinet,Furniture,1734.88,7,345.7,Sargodha
+ORD1343,2025-04-22,Customer 75,Pen Set,Office Supplies,11.75,1,3.38,Karachi
+ORD1344,2025-01-31,Customer 9,Mouse,Electronics,169.56,7,34.67,Sukkur
+ORD1345,2025-03-11,Customer 99,Whiteboard,Office Supplies,52.66,1,10.46,Hyderabad
+ORD1346,2025-07-13,Customer 49,Headphones,Electronics,527.31,6,102.92,Karachi
+ORD1347,2025-04-02,Customer 69,Table Lamp,Furniture,139.15,3,30.99,Peshawar
+ORD1348,2025-01-02,Customer 97,Cabinet,Furniture,784.18,3,160.03,Lahore
+ORD1349,2025-09-30,Customer 49,Pen Set,Office Supplies,99.33,8,24.43,Abbottabad
+ORD1350,2025-04-07,Customer 93,Bookshelf,Furniture,555.59,4,103.45,Sargodha
+ORD1351,2025-01-09,Customer 31,Monitor,Electronics,233.62,1,43.55,Rawalpindi
+ORD1352,2025-12-11,Customer 91,Keyboard,Electronics,91.69,2,19.57,Abbottabad
+ORD1353,2025-04-30,Customer 70,Mouse,Electronics,104.81,4,23.06,Rawalpindi
+ORD1354,2025-10-22,Customer 41,Mouse,Electronics,75.06,3,16.48,Gujranwala
+ORD1355,2025-12-05,Customer 67,Router,Electronics,540.01,6,138.06,Rawalpindi
+ORD1356,2025-10-30,Customer 95,Headphones,Electronics,382.01,5,92.04,Sukkur
+ORD1357,2025-06-26,Customer 83,Office Chair,Furniture,1132.51,7,229.25,Hyderabad
+ORD1358,2025-06-03,Customer 49,USB Drive,Electronics,187.07,6,46.24,Islamabad
+ORD1359,2025-12-29,Customer 19,Table Lamp,Furniture,341.35,8,78.33,Sargodha
+ORD1360,2025-10-13,Customer 68,Webcam,Electronics,70.87,1,17.81,Islamabad
+ORD1361,2025-02-10,Customer 58,USB Drive,Electronics,114.12,4,29.83,Abbottabad
+ORD1362,2025-01-27,Customer 35,Paper Ream,Office Supplies,16.11,2,4.53,Peshawar
+ORD1363,2025-10-28,Customer 93,Router,Electronics,102.1,1,17.51,Hyderabad
+ORD1364,2025-06-20,Customer 39,Table Lamp,Furniture,179.26,4,50.5,Sukkur
+ORD1365,2025-03-02,Customer 96,Laptop,Electronics,5219.67,4,1137.44,Sargodha
+ORD1366,2025-07-23,Customer 31,Whiteboard,Office Supplies,228.61,4,51.91,Sialkot
+ORD1367,2025-07-03,Customer 40,Stapler,Office Supplies,73.21,5,20.27,Faisalabad
+ORD1368,2025-08-29,Customer 98,Paper Ream,Office Supplies,63.56,8,17.94,Abbottabad
+ORD1369,2025-10-16,Customer 29,Stapler,Office Supplies,58.45,4,15.45,Bahawalpur
+ORD1370,2025-10-24,Customer 93,Printer,Electronics,171.39,1,41.09,Peshawar
+ORD1371,2025-10-19,Customer 32,Pen Set,Office Supplies,33.81,3,8.03,Quetta
+ORD1372,2025-11-25,Customer 95,Table Lamp,Furniture,256.9,6,74.49,Quetta
+ORD1373,2025-03-13,Customer 93,Webcam,Electronics,219.78,3,42.34,Sialkot
+ORD1374,2025-11-25,Customer 8,Whiteboard,Office Supplies,178.76,3,36.61,Sialkot
+ORD1375,2025-01-04,Customer 53,Mouse,Electronics,54.45,2,12.81,Islamabad
+ORD1376,2025-09-16,Customer 59,Bookshelf,Furniture,291.6,2,48.22,Multan
+ORD1377,2025-09-30,Customer 71,Mouse,Electronics,206.37,8,38.7,Peshawar
+ORD1378,2025-05-27,Customer 3,Laptop,Electronics,1207.06,1,218.38,Sialkot
+ORD1379,2025-03-18,Customer 31,Headphones,Electronics,221.14,3,45.28,Rawalpindi
+ORD1380,2025-07-23,Customer 11,Router,Electronics,504.95,5,90.69,Multan
+ORD1381,2025-04-26,Customer 39,USB Drive,Electronics,243.12,8,76.55,Hyderabad
+ORD1382,2025-10-10,Customer 61,Keyboard,Electronics,41.34,1,9.52,Lahore
+ORD1383,2025-11-27,Customer 43,Laptop,Electronics,3299.53,3,819.45,Gujranwala
+ORD1384,2025-12-21,Customer 73,Monitor,Electronics,208.11,1,52.22,Quetta
+ORD1385,2025-05-24,Customer 70,Notebook Pack,Office Supplies,19.53,1,5.37,Gujranwala
+ORD1386,2025-04-17,Customer 76,Mouse,Electronics,81.43,3,16.66,Islamabad
+ORD1387,2025-10-18,Customer 50,USB Drive,Electronics,57.59,2,16.41,Hyderabad
+ORD1388,2025-12-19,Customer 93,Table Lamp,Furniture,263.73,6,72.33,Karachi
+ORD1389,2025-02-08,Customer 44,Cabinet,Furniture,1366.11,6,350.94,Gujranwala
+ORD1390,2025-11-21,Customer 35,Router,Electronics,727.37,7,130.28,Sargodha
+ORD1391,2025-07-12,Customer 56,Webcam,Electronics,529.55,8,122.55,Islamabad
+ORD1392,2025-05-07,Customer 92,Calculator,Office Supplies,141.24,7,36.66,Karachi
+ORD1393,2025-11-21,Customer 20,Keyboard,Electronics,209.44,5,54.23,Bahawalpur
+ORD1394,2025-06-07,Customer 57,USB Drive,Electronics,174.99,6,40.16,Multan
+ORD1395,2025-08-18,Customer 72,Notebook Pack,Office Supplies,33.35,2,8.75,Sialkot
+ORD1396,2025-10-11,Customer 12,Cabinet,Furniture,1611.15,7,351.06,Gujranwala
+ORD1397,2025-07-31,Customer 50,Router,Electronics,611.46,6,96.59,Sargodha
+ORD1398,2025-07-14,Customer 22,Keyboard,Electronics,182.59,4,34.71,Islamabad
+ORD1399,2025-03-27,Customer 56,Notebook Pack,Office Supplies,85.83,5,21.46,Faisalabad
+ORD1400,2025-05-09,Customer 32,Headphones,Electronics,398.74,5,74.77,Bahawalpur
+ORD1401,2025-01-04,Customer 51,Whiteboard,Office Supplies,218.15,4,41.0,Multan
+ORD1402,2025-06-21,Customer 56,Router,Electronics,705.44,7,130.45,Abbottabad
+ORD1403,2025-12-22,Customer 26,Router,Electronics,273.62,3,62.48,Quetta
+ORD1404,2025-05-30,Customer 95,Stapler,Office Supplies,49.18,3,14.25,Bahawalpur
+ORD1405,2025-07-21,Customer 47,Whiteboard,Office Supplies,212.34,4,43.78,Karachi
+ORD1406,2025-12-16,Customer 99,Calculator,Office Supplies,89.62,4,20.37,Sialkot
+ORD1407,2025-05-30,Customer 89,Laptop,Electronics,10450.51,8,1697.01,Karachi
+ORD1408,2025-05-10,Customer 85,Headphones,Electronics,593.81,8,132.64,Islamabad
+ORD1409,2025-09-03,Customer 75,Headphones,Electronics,512.28,7,150.73,Peshawar
+ORD1410,2025-07-04,Customer 90,Table Lamp,Furniture,317.75,7,85.95,Sukkur
+ORD1411,2025-12-07,Customer 46,Table Lamp,Furniture,82.97,2,19.78,Islamabad
+ORD1412,2025-11-28,Customer 52,Router,Electronics,96.2,1,21.16,Sargodha
+ORD1413,2025-04-24,Customer 66,Stapler,Office Supplies,96.72,7,23.5,Bahawalpur
+ORD1414,2025-12-14,Customer 76,Cabinet,Furniture,989.16,4,229.55,Bahawalpur
+ORD1415,2025-02-23,Customer 38,Cabinet,Furniture,726.75,3,145.77,Peshawar
+ORD1416,2025-06-28,Customer 40,Keyboard,Electronics,95.96,2,21.84,Multan
+ORD1417,2025-02-19,Customer 57,Webcam,Electronics,281.18,4,56.36,Bahawalpur
+ORD1418,2025-12-30,Customer 15,Webcam,Electronics,383.64,6,73.61,Lahore
+ORD1419,2025-05-05,Customer 67,Stapler,Office Supplies,31.06,2,6.93,Islamabad
+ORD1420,2025-08-25,Customer 30,Table Lamp,Furniture,130.44,3,32.03,Sargodha
+ORD1421,2025-07-22,Customer 4,USB Drive,Electronics,84.35,3,25.51,Bahawalpur
+ORD1422,2025-01-03,Customer 91,Router,Electronics,376.17,4,77.75,Rawalpindi
+ORD1423,2025-02-02,Customer 74,Desk,Furniture,1575.7,5,421.31,Karachi
+ORD1424,2025-02-28,Customer 34,Table Lamp,Furniture,131.38,3,29.0,Hyderabad
+ORD1425,2025-10-28,Customer 15,Whiteboard,Office Supplies,336.4,6,75.21,Multan
+ORD1426,2025-12-28,Customer 39,Paper Ream,Office Supplies,65.5,8,18.01,Sukkur
+ORD1427,2025-05-03,Customer 40,Router,Electronics,196.54,2,37.01,Karachi
+ORD1428,2025-08-03,Customer 77,Office Chair,Furniture,997.14,6,241.04,Islamabad
+ORD1429,2025-10-03,Customer 89,Calculator,Office Supplies,151.63,7,34.81,Sukkur
+ORD1430,2025-06-11,Customer 58,Office Chair,Furniture,479.01,3,102.73,Gujranwala
+ORD1431,2025-04-10,Customer 50,Mouse,Electronics,163.56,6,35.78,Sialkot
+ORD1432,2025-12-30,Customer 57,Cabinet,Furniture,1963.65,8,478.41,Quetta
+ORD1433,2025-04-23,Customer 38,Office Chair,Furniture,324.19,2,89.47,Lahore
+ORD1434,2025-08-23,Customer 73,Notebook Pack,Office Supplies,72.54,4,17.35,Bahawalpur
+ORD1435,2025-10-06,Customer 47,Whiteboard,Office Supplies,111.6,2,21.77,Sialkot
+ORD1436,2025-02-22,Customer 95,Mouse,Electronics,201.85,8,57.4,Abbottabad
+ORD1437,2025-05-15,Customer 45,Bookshelf,Furniture,752.47,5,121.93,Abbottabad
+ORD1438,2025-05-02,Customer 27,Keyboard,Electronics,386.3,8,67.76,Sargodha
+ORD1439,2025-08-08,Customer 22,Calculator,Office Supplies,141.53,6,31.32,Gujranwala
+ORD1440,2025-10-19,Customer 45,Printer,Electronics,765.15,4,157.1,Sialkot
+ORD1441,2025-05-29,Customer 74,Notebook Pack,Office Supplies,52.1,3,16.22,Faisalabad
+ORD1442,2025-07-30,Customer 8,Cabinet,Furniture,463.56,2,132.0,Faisalabad
+ORD1443,2025-05-07,Customer 98,Printer,Electronics,512.97,3,113.88,Abbottabad
+ORD1444,2025-11-18,Customer 54,USB Drive,Electronics,222.82,8,67.39,Peshawar
+ORD1445,2025-02-17,Customer 52,Webcam,Electronics,143.74,2,34.56,Sialkot
+ORD1446,2025-10-25,Customer 1,Notebook Pack,Office Supplies,107.02,6,29.86,Abbottabad
+ORD1447,2025-02-02,Customer 69,Keyboard,Electronics,369.71,8,86.31,Peshawar
+ORD1448,2025-06-15,Customer 37,Desk,Furniture,2236.44,7,523.89,Multan
+ORD1449,2025-06-25,Customer 88,Table Lamp,Furniture,136.79,3,32.81,Sargodha
+ORD1450,2025-08-24,Customer 3,Mouse,Electronics,23.0,1,6.68,Karachi
+ORD1451,2025-08-08,Customer 26,Office Chair,Furniture,1268.87,8,382.96,Bahawalpur
+ORD1452,2025-05-21,Customer 12,Printer,Electronics,838.62,5,205.29,Hyderabad
+ORD1453,2025-11-29,Customer 22,Paper Ream,Office Supplies,36.66,5,10.66,Lahore
+ORD1454,2025-08-08,Customer 84,USB Drive,Electronics,156.78,5,44.08,Karachi
+ORD1455,2025-10-31,Customer 29,Monitor,Electronics,207.39,1,37.4,Sialkot
+ORD1456,2025-03-03,Customer 55,Webcam,Electronics,63.11,1,14.06,Bahawalpur
+ORD1457,2025-02-22,Customer 14,Printer,Electronics,1316.4,8,266.9,Multan
+ORD1458,2025-03-10,Customer 83,Paper Ream,Office Supplies,37.1,5,11.09,Hyderabad
+ORD1459,2025-11-29,Customer 22,Printer,Electronics,362.2,2,56.24,Quetta
+ORD1460,2025-07-30,Customer 79,Paper Ream,Office Supplies,32.82,4,6.88,Hyderabad
+ORD1461,2025-03-05,Customer 76,Webcam,Electronics,256.85,4,50.41,Bahawalpur
+ORD1462,2025-03-13,Customer 32,USB Drive,Electronics,196.68,6,44.44,Faisalabad
+ORD1463,2025-11-08,Customer 37,Keyboard,Electronics,181.92,4,41.6,Sargodha
+ORD1464,2025-04-07,Customer 96,Laptop,Electronics,5646.53,5,1251.32,Peshawar
+ORD1465,2025-05-03,Customer 64,Pen Set,Office Supplies,12.68,1,3.35,Peshawar
+ORD1466,2025-09-28,Customer 2,Monitor,Electronics,879.93,4,186.76,Multan
+ORD1467,2025-08-04,Customer 47,Stapler,Office Supplies,43.98,3,13.63,Sialkot
+ORD1468,2025-01-09,Customer 76,Office Chair,Furniture,1396.34,8,354.61,Karachi
+ORD1469,2025-07-23,Customer 65,Laptop,Electronics,5658.89,5,1402.84,Faisalabad
+ORD1470,2025-11-24,Customer 69,Cabinet,Furniture,1723.25,7,403.58,Sialkot
+ORD1471,2025-09-19,Customer 27,Router,Electronics,272.32,3,55.44,Sargodha
+ORD1472,2025-11-29,Customer 88,Printer,Electronics,1056.4,6,221.28,Hyderabad
+ORD1473,2025-05-03,Customer 8,Keyboard,Electronics,233.94,5,54.6,Rawalpindi
+ORD1474,2025-01-29,Customer 40,Keyboard,Electronics,290.81,7,73.14,Hyderabad
+ORD1475,2025-01-06,Customer 21,Office Chair,Furniture,288.81,2,68.39,Quetta
+ORD1476,2025-05-18,Customer 94,Paper Ream,Office Supplies,37.34,5,8.51,Sukkur
+ORD1477,2025-09-26,Customer 9,Monitor,Electronics,212.74,1,43.73,Faisalabad
+ORD1478,2025-01-29,Customer 64,Calculator,Office Supplies,43.97,2,10.04,Abbottabad
+ORD1479,2025-02-22,Customer 74,Calculator,Office Supplies,64.25,3,13.53,Hyderabad
+ORD1480,2025-01-07,Customer 32,Monitor,Electronics,922.38,4,144.18,Lahore
+ORD1481,2025-01-19,Customer 71,Whiteboard,Office Supplies,322.28,6,61.92,Sargodha
+ORD1482,2025-06-13,Customer 35,Headphones,Electronics,308.6,4,69.59,Abbottabad
+ORD1483,2025-01-27,Customer 23,Keyboard,Electronics,249.45,6,64.16,Rawalpindi
+ORD1484,2025-08-27,Customer 37,Cabinet,Furniture,272.7,1,49.65,Sargodha
+ORD1485,2025-07-08,Customer 26,Pen Set,Office Supplies,66.04,6,17.69,Faisalabad
+ORD1486,2025-07-08,Customer 76,Calculator,Office Supplies,115.27,5,22.43,Quetta
+ORD1487,2025-01-13,Customer 30,Desk,Furniture,1116.14,4,351.89,Sialkot
+ORD1488,2025-12-03,Customer 49,Paper Ream,Office Supplies,8.72,1,1.6,Abbottabad
+ORD1489,2025-08-03,Customer 63,Pen Set,Office Supplies,22.58,2,7.16,Lahore
+ORD1490,2025-09-24,Customer 53,Printer,Electronics,826.74,5,204.49,Bahawalpur
+ORD1491,2025-02-18,Customer 65,Paper Ream,Office Supplies,70.07,8,13.34,Islamabad
+ORD1492,2025-12-06,Customer 17,USB Drive,Electronics,61.1,2,13.2,Rawalpindi
+ORD1493,2025-07-21,Customer 90,Pen Set,Office Supplies,64.21,5,17.56,Abbottabad
+ORD1494,2025-04-14,Customer 18,Stapler,Office Supplies,89.15,6,21.44,Sargodha
+ORD1495,2025-08-27,Customer 41,Calculator,Office Supplies,40.97,2,8.66,Peshawar
+ORD1496,2025-06-07,Customer 60,Monitor,Electronics,1442.66,6,238.42,Faisalabad
+ORD1497,2025-12-27,Customer 90,Monitor,Electronics,409.87,2,96.7,Gujranwala
+ORD1498,2025-02-16,Customer 92,Mouse,Electronics,106.72,4,22.35,Rawalpindi
+ORD1499,2025-05-14,Customer 23,Paper Ream,Office Supplies,56.15,7,14.99,Lahore
+ORD1500,2025-02-18,Customer 60,USB Drive,Electronics,242.69,8,65.28,Karachi
