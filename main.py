@@ -120,19 +120,17 @@ def monthly_sales_trends(df):
     print("MONTHLY SALES TRENDS")
     print("=" * 60)
 
-    # Convert Order Date to datetime
     df["Order Date"] = pd.to_datetime(df["Order Date"])
 
-    # Create Month column
-    df["Month"] = df["Order Date"].dt.strftime("%B")
     monthly_summary = (
-        df.groupby("Month")
+        df.groupby(df["Order Date"].dt.to_period("M"))
         .agg(
             Orders=("Order ID", "count"),
             Total_Sales=("Sales", "sum"),
             Total_Profit=("Profit", "sum")
         )
     )
+
     print(monthly_summary)
 
 def customer_analysis(df):
@@ -155,8 +153,9 @@ def customer_analysis(df):
     print("\nTop 10 Customers")
     print(customer_summary.head(10))
     print("\nHighest Spending Customer")
-    print(customer_summary.head(1))
-
+    # print(customer_summary.head(1))
+    print(customer_summary.iloc[0])
+    
 def export_sales_report(df):
 
     print("\nGenerating Sales Report...")

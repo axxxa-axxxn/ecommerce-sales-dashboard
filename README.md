@@ -110,11 +110,11 @@ which contains category-wise:
 
 - Orders
 - Quantity
-- Revenue
+- Sales
 - Profit
 
 ---
 
 ## Author
 
-Developed using **Python** and **Pandas** for learning Data Analysis and CLI application development.
+Ayela Ahsan
